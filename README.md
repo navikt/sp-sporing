@@ -3,6 +3,8 @@ Sporing
 
 Sporer MYE bedre enn diverse andre sporingstjenester!
 
+Imaget heter `sp-sporing` som repoet, men Nais-applikasjonen heter av historiske grunner `sporing` og ikke `sp-sporing`.
+
 ---
 **Produksjon**:
 https://sporing.intern.nav.no
